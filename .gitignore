@@ -1,0 +1,6 @@
+python/.venv/
+r/.uvr/library/
+__pycache__/
+*.pyc
+*.jls
+.DS_Store

@@ -1,0 +1,9 @@
+[project]
+name = "canapes-movielens"
+r_version = ">=4.6.0"
+bare = true
+
+[dependencies]
+arrow = "*"
+rsparse = "*"
+float = "=0.3-3"

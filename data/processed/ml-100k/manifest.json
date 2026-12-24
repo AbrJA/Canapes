@@ -1,0 +1,48 @@
+{
+  "dataset": "MovieLens 100k",
+  "source": "https://grouplens.org/datasets/movielens/100k/",
+  "format": "Arrow IPC file (.arrow)",
+  "raw_dir": "data/raw/ml-100k",
+  "processed_dir": "data/processed/ml-100k",
+  "split": {
+    "method": "per-user chronological holdout",
+    "order_columns": [
+      "timestamp",
+      "item"
+    ],
+    "test_fraction": 0.2,
+    "train_rows": 79619,
+    "test_rows": 20381,
+    "train_users": 943,
+    "test_users": 943
+  },
+  "stats": {
+    "n_ratings": 100000,
+    "n_users": 943,
+    "n_items": 1682,
+    "n_movies": 1682,
+    "rating_min": 1.0,
+    "rating_max": 5.0,
+    "duplicates": 0
+  },
+  "files": {
+    "ratings.arrow": {
+      "rows": 100000,
+      "sha256": "478decc7b70d64dd4d0e491cfa90cbce2c3e7cd78eb347bae4fa69026971d287"
+    },
+    "movies.arrow": {
+      "rows": 1682,
+      "sha256": "09bce4f51dcd1bad6f9d3930216dd60899e5375957c3cf063ab4683bb18d7992"
+    }
+  },
+  "raw_sha256": {
+    "u.data": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490",
+    "u.item": "553841ebc7de3a0fd0d6b62a204ea30c1e651aacfb2814c7a6584ac52f2c5701",
+    "u.genre": "9757e0d3e6b298159a80dd48eaf938114690e911e39af97a76949ef1663610bb"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "duckdb": "2.0.1",
+    "pyarrow": "27.0.0"
+  }
+}
